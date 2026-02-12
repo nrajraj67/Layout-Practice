@@ -1,0 +1,123 @@
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+
+form {
+  background: #ffffff;
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+.Heading {
+  text-align: center;
+  margin-top: 30px;
+  color: white;
+}
+
+.Heading h1 {
+  margin-bottom: 10px;
+}
+
+
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: black
+}
+
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="file"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #667eea;
+  outline: none;
+  box-shadow: 0 0 5px rgba(102, 126, 234, 0.5);
+}
+
+
+input[type="radio"],
+input[type="checkbox"] {
+  margin-right: 6px;
+  margin-top: 10px;
+ 
+}
+input[type="radio"]+ span,
+input[type="checkbox"]+ span {
+  width: 16px;
+  height: 16px;
+  color: black;
+}
+
+
+p {
+  color: red;
+  font-size: 13px;
+  margin: 4px 0 0 0;
+}
+
+
+input[type="submit"],
+input[type="reset"] {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+
+input[type="submit"] {
+  background-color: #667eea;
+  color: white;
+  margin-right: 10px;
+}
+
+input[type="submit"]:hover {
+  background-color: #5a67d8;
+}
+
+
+input[type="reset"] {
+  background-color: #e53e3e;
+  color: white;
+}
+
+input[type="reset"]:hover {
+  background-color: #c53030;
+}
+
+
+@media (max-width: 600px) {
+  form {
+    margin: 20px;
+    padding: 20px;
+  }
+}
